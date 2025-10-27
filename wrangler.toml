@@ -1,0 +1,30 @@
+name = "cf-ai-chatbot"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# Durable Object binding
+[[durable_objects.bindings]]
+name = "CHAT_SESSION"
+class_name = "ChatSession"
+script_name = "cf-ai-chatbot"
+
+# Durable Object migration
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ChatSession"] 
+
+# AI binding
+[ai]
+binding = "AI"
+
+# Assets binding (for serving frontend files)
+[assets]
+directory = "public"
+
+
+
+
+
+
+
+
